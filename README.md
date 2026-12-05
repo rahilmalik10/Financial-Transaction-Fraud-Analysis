@@ -1,81 +1,70 @@
-# Financial Transaction Fraud Analysis
-
-An end-to-end data analytics project focused on identifying fraudulent financial transactions, analyzing suspicious patterns, and generating actionable business insights using Python, SQL, and Power BI.
+# Financial Transaction Fraud Pattern Analysis
 
 ## Project Overview
+This project analyzes financial transactions to identify suspicious activities and detect potential fraud patterns using Python, SQL, and Streamlit.
 
-Financial fraud is a major challenge for banks and financial institutions. This project aims to analyze financial transaction data to understand fraudulent activities, identify unusual transaction patterns, and support data-driven decision-making.
+## Objectives
+- Analyze large-scale financial transaction data.
+- Identify unusual transaction amounts using IQR and Z-score.
+- Detect suspicious transaction patterns using rule-based indicators.
+- Analyze transaction velocity and time-based fraud trends.
+- Build an interactive fraud monitoring dashboard.
 
-The project follows an end-to-end data analytics workflow, from data preprocessing and exploratory analysis to SQL analysis and business intelligence dashboards.
+## Dataset
+Source: Kaggle - Credit Card Fraud Detection
 
-## Project Objectives
+The dataset contains:
+- Training transactions: 1,296,675
+- Testing transactions: 555,719
+- Target variable: is_fraud
 
-- Analyze financial transaction data.
-- Identify fraudulent and legitimate transactions.
-- Understand patterns and trends in fraudulent activities.
-- Perform data cleaning and preprocessing.
-- Conduct Exploratory Data Analysis (EDA).
-- Analyze transactions using SQL.
-- Develop interactive dashboards.
-- Generate meaningful business insights.
-
-## Technologies & Tools
-
+## Technology Stack
 - Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- MySQL
-- Power BI
-- Jupyter Notebook
-- Git & GitHub
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- Scikit-learn
+- SQLite
+- Streamlit
 
 ## Project Structure
+- data/raw: Original datasets
+- data/processed: Cleaned dataset
+- notebooks: Data inspection and EDA
+- sql: SQL analysis queries
+- app: Streamlit dashboard
+- fraud_analysis.db: SQLite database
+- requirements.txt: Python dependencies
 
-```text
-Financial-Transaction-Fraud-Analysis/
-│
-├── data/
-│   ├── raw/
-│   └── processed/
-│
-├── notebooks/
-│
-├── sql/
-│
-├── app/
-│
-├── reports/
-│   └── figures/
-│
-├── README.md
-│
-└── requirements.txt
-```
+## Analysis and Methodology
+1. Data inspection and cleaning
+2. Exploratory Data Analysis
+3. Transaction time and velocity analysis
+4. IQR and Z-score anomaly detection
+5. Rule-based fraud indicators
+6. Combined transaction risk scoring
+7. SQL-based fraud analysis
+8. Interactive dashboard development
 
-## Project Workflow
+## Dashboard Features
+- Transaction overview and KPIs
+- Fraud distribution
+- Fraud rate by merchant category
+- Hourly fraud trends
+- Transaction risk distribution
+- High-risk transaction alerts
 
-1. Data Collection
-2. Data Cleaning and Preprocessing
-3. Exploratory Data Analysis (EDA)
-4. Fraud Pattern Identification
-5. SQL-Based Analysis
-6. Data Visualization
-7. Power BI Dashboard Development
-8. Business Insights and Reporting
+## Important Note
+The risk score is based on rule-based indicators. A high-risk transaction is not automatically a confirmed fraudulent transaction.
 
-## Key Analysis Areas
+## Installation
 
-- Fraud vs. legitimate transaction distribution.
-- Transaction amount analysis.
-- Fraud patterns across transaction types.
-- Suspicious transaction behavior.
-- Time-based fraud trends.
-- Identification of high-risk transaction patterns.
+Install the required libraries:
+
+pip install -r requirements.txt
+
+## Run the Dashboard
+
+streamlit run app/app.py
 
 ## Project Status
-
-🚧 Project setup completed. Development in progress.
-
-Further analysis, visualizations, SQL queries, and dashboard results will be documented as the project progresses.
+Data analysis, SQL analysis, and dashboard development completed.
