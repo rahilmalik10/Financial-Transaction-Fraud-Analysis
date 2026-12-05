@@ -2,6 +2,7 @@
 import streamlit as st
 import pandas as pd
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 st.set_page_config(
     page_title="Financial Fraud Monitoring",
@@ -9,7 +10,7 @@ st.set_page_config(
     layout="wide"
 )
 
-DATA_PATH = "/content/drive/MyDrive/Financial-Transaction-Fraud-Analysis/data/processed/fraud_train_cleaned.csv"
+DATA_PATH = Path(__file__).resolve().parent.parent / "data" / "processed" / "fraud_train_sample.csv"
 
 @st.cache_data
 def load_data():
